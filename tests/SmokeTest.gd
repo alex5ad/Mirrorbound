@@ -17,23 +17,20 @@ var _extra_mode := false
 var _extra_seen := false
 var _extra_finish_t := -1.0
 var _last_extra_floor := -1
-## [scenă, etaj (-99 = oricare), secunde în scenă, nume fișier]
+var _extra_scene_t := 0.0
+## Only the small set of frames shown in README.md is captured.
+## [scene, floor (-99 = any), seconds in scene, file name]
 const SHOTS := [
-	["IntroGates", -99, 3.2, "01_intro"],
-	["IntroGates", -99, 5.6, "02_intro_beam"],
 	["MirrorRoom", 0, 4.0, "03_mirror_king"],
 	["CastleMap", 1, 1.0, "04_map"],
-	["DungeonFloor", 1, 2.9, "05_floor_1"],
-	["DungeonFloor", 11, 1.2, "05b_chapter2"],
-	["DungeonFloor", 27, 2.3, "05c_skeletons"],
-	["DungeonFloor", 10, 2.4, "06_boss1"],
 	["DungeonFloor", 15, 2.3, "07_spirits"],
-	["DungeonFloor", 20, 2.4, "08_boss2"],
-	["DungeonFloor", 35, 2.4, "09_phantoms"],
-	["DungeonFloor", 40, 2.4, "10_boss4"],
 	["DungeonFloor", 50, 2.4, "11_boss5"],
-	["CastleMap", 0, 0.9, "12_bounce_back"],
-	["ThroneEnding", -99, 3.0, "13_throne"],
+]
+
+## Mirror Trials are captured in a second --extra run. Floors are extra levels.
+const EXTRA_SHOTS := [
+	["MainMenu", -99, 0.6, "15_trials_menu"],
+	["DungeonFloor", 5, 1.0, "15b_trial_5_elites"],
 ]
 
 
@@ -78,9 +75,12 @@ func _process(delta: float) -> void:
 				_extra_seen = true
 	_scene_t += delta
 	_accept_t += delta
-	if sname == "DungeonFloor" and GameState.extra_mode and GameState.extra_level != _last_extra_floor:
-		_last_extra_floor = GameState.extra_level
-		_floors.append(_last_extra_floor)
+	if sname == "DungeonFloor" and GameState.extra_mode:
+		if GameState.extra_level != _last_extra_floor:
+			_last_extra_floor = GameState.extra_level
+			_extra_scene_t = 0.0
+			_floors.append(_last_extra_floor)
+		_extra_scene_t += delta
 	_maybe_shot(sname)
 	match sname:
 		"MainMenu":
@@ -109,11 +109,10 @@ func _process(delta: float) -> void:
 				_save_shot("13b_book")
 			var panel: PanelContainer = scene.get("end_panel")
 			if panel and not panel.visible:
-				_press_accept_every(0.15)  # nu apăsa „JOACĂ DIN NOU” (are focus)
+				_press_accept_every(0.15)  # do not press PLAY AGAIN after it takes focus
 			if panel and panel.visible and _end_seen < 0.0:
 				_end_seen = _scene_t
 			if panel and panel.visible and _scene_t - _end_seen > 0.8:
-				_shoot_end()
 				if GameState.run_active or GameState.coins <= 0:
 					print("SMOKE FAIL: run_active=", GameState.run_active, " coins=", GameState.coins)
 					get_tree().quit(1)
@@ -141,7 +140,10 @@ func _check_extra_finish() -> void:
 
 
 func _maybe_shot(sname: String) -> void:
-	if _shots_dir == "" or _extra_mode:
+	if _shots_dir == "":
+		return
+	if _extra_mode:
+		_maybe_extra_shot(sname)
 		return
 	for s in SHOTS:
 		var key: String = s[3]
@@ -157,10 +159,20 @@ func _maybe_shot(sname: String) -> void:
 		print("[smoke] shot ", key)
 
 
-func _shoot_end() -> void:
-	if _shots_dir != "":
+func _maybe_extra_shot(sname: String) -> void:
+	for s in EXTRA_SHOTS:
+		var key: String = s[3]
+		var t := _scene_t if sname == "MainMenu" else _extra_scene_t
+		if _taken.has(key) or s[0] != sname or t < float(s[2]):
+			continue
+		var fl: int = s[1]
+		var cur := GameState.extra_level if sname == "DungeonFloor" else -99
+		if fl != -99 and fl != cur:
+			continue
+		_taken[key] = true
 		var img := get_viewport().get_texture().get_image()
-		img.save_png(_shots_dir + "/14_end.png")
+		img.save_png(_shots_dir + "/" + key + ".png")
+		print("[smoke] shot ", key)
 
 
 func _isolate_save() -> void:
@@ -236,7 +248,7 @@ func _drive_extra_dungeon(scene: Node) -> void:
 	if player == null:
 		return
 	GameState.player_hp = GameState.max_hp
-	if _scene_t < 1.2:
+	if _extra_scene_t < 1.2:
 		return
 	var enemies: Node = scene.get("enemies")
 	for e in enemies.get_children():

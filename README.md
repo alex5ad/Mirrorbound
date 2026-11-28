@@ -47,31 +47,19 @@ The game uses fifteen verified CC0 tracks from OpenGameArt. Each of the five cha
 
 ## Screenshots
 
-Batch 14 was captured from the visual smoke runner at 1152x648 with `--step=5`. The PNGs are kept in `docs/screenshots/batch14/`.
+A small set of sample frames captured from the running game at 1152x648. Campaign shots use `--step=5`; Mirror Trials shots use `--extra`. Capture commands are in `docs/screenshots/batch15/CAPTURE.txt`.
 
-| Title screen | Royal shop | Castle gates |
-| --- | --- | --- |
-| ![Title screen](docs/screenshots/batch14/00_menu.png) | ![Royal shop](docs/screenshots/batch14/00b_shop.png) | ![Castle gates](docs/screenshots/batch14/01_intro.png) |
+| Title screen | Royal shop | Mirror room | Castle map |
+| --- | --- | --- | --- |
+| ![Title screen](docs/screenshots/batch15/00_menu.png) | ![Royal shop](docs/screenshots/batch15/00b_shop.png) | ![Mirror room](docs/screenshots/batch15/03_mirror_king.png) | ![Castle map](docs/screenshots/batch15/04_map.png) |
 
-| The mirror | Castle map | Floor 1 |
-| --- | --- | --- |
-| ![The mirror](docs/screenshots/batch14/03_mirror_king.png) | ![Castle map](docs/screenshots/batch14/04_map.png) | ![Floor 1](docs/screenshots/batch14/05_floor_1.png) |
+| Combat | Pause card | Final boss | Book of Darkness |
+| --- | --- | --- | --- |
+| ![Combat](docs/screenshots/batch15/07_spirits.png) | ![Pause card](docs/screenshots/batch15/05d_pause.png) | ![Final boss](docs/screenshots/batch15/11_boss5.png) | ![Book of Darkness](docs/screenshots/batch15/13b_book.png) |
 
-| Pause card | Boss 1 | Spirits |
-| --- | --- | --- |
-| ![Pause card](docs/screenshots/batch14/05d_pause.png) | ![Boss 1](docs/screenshots/batch14/06_boss1.png) | ![Spirits](docs/screenshots/batch14/07_spirits.png) |
-
-| Boss 2 | Phantom knights | Boss 4 |
-| --- | --- | --- |
-| ![Boss 2](docs/screenshots/batch14/08_boss2.png) | ![Phantom knights](docs/screenshots/batch14/09_phantoms.png) | ![Boss 4](docs/screenshots/batch14/10_boss4.png) |
-
-| Boss 5 | Bounce-back map | Throne room |
-| --- | --- | --- |
-| ![Boss 5](docs/screenshots/batch14/11_boss5.png) | ![Bounce-back map](docs/screenshots/batch14/12_bounce_back.png) | ![Throne room](docs/screenshots/batch14/13_throne.png) |
-
-| Book of Darkness | Ending | |
-| --- | --- | --- |
-| ![Book of Darkness](docs/screenshots/batch14/13b_book.png) | ![Ending](docs/screenshots/batch14/14_end.png) | |
+| Mirror Trials menu | Trial 5 elites |
+| --- | --- |
+| ![Mirror Trials menu](docs/screenshots/batch15/15_trials_menu.png) | ![Trial 5 elites](docs/screenshots/batch15/15b_trial_5_elites.png) |
 
 ## Tests
 

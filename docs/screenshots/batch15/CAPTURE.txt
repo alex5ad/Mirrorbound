@@ -1,0 +1,25 @@
+Mirrorbound — README screenshot samples
+=======================================
+
+These ten PNGs are real frames rendered by the game at its native 1152x648
+resolution. They are the only screenshots referenced by README.md. No image
+generation, painting or post-processing was used.
+
+Captured with Godot 4.7.1.stable under Xvfb so the game textures render
+correctly; plain headless mode produces null textures.
+
+Commands:
+
+  mkdir -p /tmp/shots_campaign /tmp/shots_extra
+
+  xvfb-run -a godot --path . res://tests/SmokeTest.tscn -- \
+      --shots=/tmp/shots_campaign --step=5
+
+  xvfb-run -a godot --path . res://tests/SmokeTest.tscn -- \
+      --shots=/tmp/shots_extra --extra
+
+The campaign run supplies the menu, shop, mirror room, castle map, combat,
+pause card, final boss and Book of Darkness. The extra run supplies the
+Mirror Trials menu and the elite-enemy trial shot.
+
+The wider batch14 archive is still present in docs/screenshots/batch14/.
