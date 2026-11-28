@@ -1,0 +1,18 @@
+Pack: 16x16 Minimalistic RPG Sprites (some tiles)
+Author: Joyeuse
+Source: https://opengameart.org/content/16x16-minimalistic-rpg-spritessome-tiles
+License: CC0 1.0 Universal (OpenGameArt lists "License(s): CC0"; the page states
+         "Attribution Instructions: not necessary but appreciated".)
+Downloaded: 2026-11-28
+
+The source sheet is kept untouched at assets/imported/medieval-cc0/minimal_rpg_sprites_tiles_joyeuse_CC0.png
+(108x112, 16x16 cells).
+
+Frames extracted here:
+  king_old_00.png     - crowned royal figure, sheet cell (row 0, col 4)
+  king_young_00.png   - the same figure in its second pose, sheet cell (row 2, col 4)
+
+The green grass background was made transparent. No pixels were resampled.
+The animated King Pack 2 by LuizMelo (https://luizmelo.itch.io/medieval-king-pack-2,
+CC0, bundled License.txt) is kept as source material in assets/imported/medieval-cc0/
+but is not used in the game.

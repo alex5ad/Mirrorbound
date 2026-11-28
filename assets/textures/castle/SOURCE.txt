@@ -1,0 +1,18 @@
+Castle map backdrop (CC0 1.0 Universal).
+
+cc0_castle_side_view.png (2304 x 1512)
+  Derived from: source/vintage_castle_landscape_original.svg
+  Source page: https://openclipart.org/315153/vintage-castle-landscape-line-art
+  Direct SVG: https://openclipart.org/download/315153/1549923541.svg
+  Author: GDJ
+  License quote: "All Clipart are Released into the Public Domain."
+  License quote: "We use the Creative Commons Zero 1.0 Public Domain License every time an artist uploads a piece of clipart to Openclipart to make it clear the artist is releasing the creative work for anyone to use for any reason, even commercially."
+  License page: https://openclipart.org/share
+
+The source SVG is an unchanged byte-for-byte download (SHA-256
+f76d6b7696ace5429ecbe99c268154112eb34494119342891f5e76c9d026b4f2).
+The runtime PNG was rasterised from it at 2304 px wide and reduced to 256
+colours. No other edits were made. The 50 chamber doors and wider boss doors
+in CastleMap.gd are drawn by the game over this illustration.
+
+Full CC0 1.0 legal text is in LICENSE.txt. Downloaded 2026-11-28.

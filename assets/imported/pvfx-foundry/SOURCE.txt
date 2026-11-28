@@ -1,0 +1,18 @@
+Pack: PVFX Foundry v1.2.0 - 253 Free Pixel-Art VFX
+Author: nerijs
+Source: https://nerijs.itch.io/pvfx-foundry
+License: CC0 1.0 Universal for sprite sheets, manifests, pack metadata and docs — see LICENSE.txt (extracted verbatim from the archive)
+Downloaded: 2026-11-28 from itch.io free game-assets catalog (name-your-own-price, $0)
+Archive: pvfx-foundry-1.2.0.zip
+Archive SHA-256 (filtered staged copy):
+  4a3f57f286dc139cc39eed82a6f4d9ea7e02acc1c1090412074e815fc83e89d7
+Original archive size before filtering: 29,630,787 bytes
+Theme fit: shield bash, holy nova, shadow spikes, void rift, hex sigil, impact flashes — parry reflections and the Book of Darkness magic.
+Status: staged only. Not imported into Godot and not wired into any scene or script.
+
+License scope: the publisher's LICENSE.txt dedicates only effects/**/sprite-sheet.png,
+effects/**/manifest.json, legacy/0.10.0/ (under its own license), pack metadata and
+docs. The downloaded archive also contained effects/**/recipe.json (effect-program
+source) and legacy/1.0.0/, which that dedication excludes. Those files were removed
+from this staged copy and CHECKSUMS.sha256 / PROVENANCE.json were regenerated for the
+remaining CC0-scoped files. No filtered file is used by the game.

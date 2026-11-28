@@ -1,0 +1,27 @@
+Source archives for the CC0 replacements now used in assets/sprites/oga_*/.
+Every page below declares its artwork CC0 1.0 Universal, which is compatible with
+this repository's CC0 license and permits redistribution of the derived frames.
+
+1. 496 pixel art icons for medieval/fantasy RPG - gnola14
+   https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg
+   Archive: rpg_icons.zip
+   Used for: coin, mirror, book, chest and sword icons in assets/sprites/oga_icons/.
+
+2. Skeleton and Ghost spritesheets (Ars Notoria) - Balmer
+   https://opengameart.org/content/skeleton-and-ghost-spritesheets-ars-notoria
+   Archive: skeleton_ghost.zip
+   Used for: ghost, spirit and skeleton animation frames in assets/sprites/oga_spirits/.
+
+3. Fantasy 16x16 Asset Pack - OddPotatoGift
+   https://opengameart.org/content/fantasy-16x16-asset-pack
+   Archive: fantasy16.zip
+   Used for: monster animation frames in assets/sprites/oga_fantasy/.
+
+4. Roguelike pack - Kenney Vleugels (with help from Lynn Evers)
+   https://opengameart.org/content/roguelikerpg-pack-1700-tiles
+   Archive: roguelike_pack.zip
+   Staged for future tileset work; its own License.txt states CC0.
+
+All archives were downloaded on 2026-11-28 from OpenGameArt.org. Original license
+text is preserved in LICENSE.txt next to this file. Frames were extracted and, where
+needed, resized to 16x16 with nearest-neighbour filtering; no gameplay values changed.

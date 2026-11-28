@@ -1,0 +1,15 @@
+Pack: 496 pixel art icons for medieval/fantasy RPG
+Author: gnola14
+Source: https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg
+License: CC0 1.0 Universal (declared on the OpenGameArt page)
+Downloaded: 2026-11-28
+
+Files kept here were downscaled from the original 34x34 to 16x16 with nearest-neighbour
+filtering to match the game's pixel grid:
+  I_GoldCoin_16.png   - coin counter on the main menu
+  I_Mirror_16.png     - Cursed Mirror emblem
+  I_Book_16.png       - Book of Darkness emblem
+  I_Chest01_16.png    - Royal Chest
+  S_Sword01_16.png    - sword emblem
+
+The source archive is kept at assets/imported/oga-cc0-packs/rpg_icons.zip.

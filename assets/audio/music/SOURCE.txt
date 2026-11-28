@@ -1,0 +1,253 @@
+Mirrorbound — verified CC0 / public-domain soundtrack
+======================================================
+
+Every file here was downloaded from an OpenGameArt.org page that marks the work
+as CC0 and links the CC0 1.0 deed. They are public-domain dedications, not
+"royalty free", non-commercial-only or CC-BY-SA licences. No AI-generated
+material is included. Files were copied or renamed only; the bytes were not
+edited. Hashes below are SHA-256 of the local files.
+
+Canonical CC0 deed (https://creativecommons.org/publicdomain/zero/1.0/):
+  "You can copy, modify, distribute and perform the work, even for
+   commercial purposes, all without asking permission."
+
+=======================================================================
+MENU, MIRROR ROOM AND MIRROR TRIALS (added earlier)
+=======================================================================
+
+-----------------------------------------------------------------------
+dark_place.ogg — Mirror Trials combat loop
+-----------------------------------------------------------------------
+Source page:  https://opengameart.org/content/dark-place-loop
+Author:       SkyleTheFrench
+License:      CC0 (source page "License(s): CC0", linked to the CC0 1.0 deed)
+License quote from source page:
+  "No need to credit any of my musics, but I appreciate if you do!"
+Description quote from source page:
+  "A little dark loop ambient music :)"
+Original file: https://opengameart.org/sites/default/files/dark_place.ogg
+Local file:    assets/audio/music/dark_place.ogg (unchanged copy)
+Duration:      54.86 s
+SHA-256:       c78a433139ace4a050b5d4a1b9b94bcf1f04d059345c849c7c234a2fe0eda102
+Game use:      Mirror Trials levels 1-24 ("trial" music).
+
+-----------------------------------------------------------------------
+cathedral_forest.ogg — Mirror Trials milestone / finale loop
+-----------------------------------------------------------------------
+Source page:  https://opengameart.org/content/cathedral-in-the-forest-ambient-loop
+Author:       congusbongus
+License:      CC0 (source page "License(s): CC0", linked to the CC0 1.0 deed)
+Description quote from source page:
+  "Seamless ambient loop, for space or dark games / Pads and bells"
+Original file: https://opengameart.org/sites/default/files/forest_2.ogg
+Local file:    assets/audio/music/cathedral_forest.ogg (renamed only, bytes unchanged)
+Duration:      136.97 s
+SHA-256:       b9e05a1fcd5869b63193515e2a9c1bd578906a78e628e307f19527d387262593
+Game use:      Mirror Trials levels 5, 10, 15, 20 and 25 ("trial_boss" music).
+
+-----------------------------------------------------------------------
+global_resonance.ogg — mirror room / quiet castle music
+-----------------------------------------------------------------------
+Source page:  https://opengameart.org/content/global-resonance
+Author:       Eponasoft
+License:      CC0 (source page "License(s): CC0", linked to the CC0 1.0 deed)
+Description quote from source page:
+  "A soundtrack originally composed for Darkness Ethereal's 'Distant Promises'
+   in 2002. The game was never completed, and thus this track is released
+   into the public domain."
+Original file: https://opengameart.org/sites/default/files/global_resonance.ogg
+Local file:    assets/audio/music/global_resonance.ogg (unchanged copy)
+Duration:      157.37 s
+SHA-256:       b5095b1517e0563141e4158554b8730e30e82fcb2000c1081bd448dd4b722a24
+Game use:      Mirror room ("mirror" music).
+
+-----------------------------------------------------------------------
+the_bards_tale.mp3 — title screen theme
+-----------------------------------------------------------------------
+Source page:  https://opengameart.org/content/medieval-the-bards-tale
+Author:       RandomMind
+License:      CC0 (source page "License(s): CC0", linked to the CC0 1.0 deed)
+Description quote from source page:
+  "This is my fantasy music track available in full and loop version.
+   Can be used for any commercial project."
+Original file: https://opengameart.org/sites/default/files/The_Bards_Tale.mp3
+Local file:    assets/audio/music/the_bards_tale.mp3 (renamed only, bytes unchanged)
+Duration:      158.59 s
+SHA-256:       6e93e8e8215bea17a209c321c182111058e024c53e3ad775ce1481ca1d1fcfc2
+Game use:      Main menu and castle gates ("menu" music).
+
+=======================================================================
+MAIN STORY: ONE CHAPTER BED PER CHAPTER, ONE BOSS THEME PER BOSS,
+AND A SEPARATE FINAL-BOSS THEME
+=======================================================================
+
+-----------------------------------------------------------------------
+crypt_whispers.ogg — chapter 1, Ghost Crypt (floors 1-9)
+-----------------------------------------------------------------------
+Source page:  https://opengameart.org/content/whispers-in-the-fog
+Author:       Ruhinre
+License:      CC0 (source page "License(s): CC0", linked to the CC0 1.0 deed)
+License quote from source page:
+  "Credit is appreciated but not necessary."
+Description quote from source page:
+  "Short, seamless dungeon crawler loop with a mysterious, ethereal mood.
+   Perfect for dark fantasy exploration."
+Original file: https://opengameart.org/sites/default/files/whispers_in_the_fog.ogg
+Local file:    assets/audio/music/crypt_whispers.ogg (renamed only, bytes unchanged)
+Duration:      15.36 s
+SHA-256:       3900af8578b0a771f2362118c7885a5078ea2c65170cbd0c5cad64b3162ffffd
+Game use:      "chapter_1" — ghost exploration, plus the IntroGates bridge.
+
+-----------------------------------------------------------------------
+abandoned_castle.ogg — chapter 2, Spirit Catacombs (floors 11-19)
+-----------------------------------------------------------------------
+Source page:  https://opengameart.org/content/abandoned-castle-music-loop
+Author:       StarNinjas
+License:      CC0 (source page "License(s): CC0", linked to the CC0 1.0 deed)
+License quote from source page:
+  "Credit is appreciated!"
+Description quote from source page:
+  "A music I made that is a bit spooky, reminds of the music in The Legend
+   of Zelda Twilight Princess, when you are in the twilight realm."
+Original file: https://opengameart.org/sites/default/files/abandoned_castle_music_-_starninjas_6.ogg
+Local file:    assets/audio/music/abandoned_castle.ogg (renamed only, bytes unchanged)
+Duration:      31.26 s
+SHA-256:       4dd6b975f65d3e60417d5f15e9a915078e38cfd6f5203fb5636bb389d2f8c4e2
+Game use:      "chapter_2" — spirit exploration.
+
+-----------------------------------------------------------------------
+death_waltz.ogg — chapter 3, Skeleton Ossuary (floors 21-29)
+-----------------------------------------------------------------------
+Source page:  https://opengameart.org/content/death-waltz
+Author:       northivanastan
+License:      CC0 (source page "License(s): CC0", linked to the CC0 1.0 deed)
+Description quote from source page:
+  "A MIDI track suitable for dark castle levels in fantasy games. I decided
+   to make a track in 3/4 to push my creativity."
+Original file: https://opengameart.org/sites/default/files/death_waltz.ogg
+Local file:    assets/audio/music/death_waltz.ogg (unchanged copy)
+Duration:      118.09 s
+SHA-256:       0aac91153fe2c36f0ee312fc047dc853752a87998d420e8259d7939a9e3c08d9
+Game use:      "chapter_3" — skeleton archer exploration.
+
+-----------------------------------------------------------------------
+heavy_dungeon.ogg — chapter 4, Corrupted Barracks (floors 31-39)
+-----------------------------------------------------------------------
+Source page:  https://opengameart.org/content/heavy-dungeon
+Author:       MintoDog
+License:      CC0 (source page "License(s): CC0", linked to the CC0 1.0 deed)
+Description quote from source page:
+  "Music for dungeon theme. This music is loopable."
+Original file: https://opengameart.org/sites/default/files/heavy_dungeon_bpm160_0.ogg
+Local file:    assets/audio/music/heavy_dungeon.ogg (renamed only, bytes unchanged)
+Duration:      96.00 s
+SHA-256:       ae7855a22eefe0e3221f0d3bcde59049e438786212a64ab4310b79a403156556
+Game use:      "chapter_4" — phantom knight exploration (organ and drums).
+
+-----------------------------------------------------------------------
+great_labyrinth.ogg — chapter 5, Book Abyss (floors 41-49)
+-----------------------------------------------------------------------
+Source page:  https://opengameart.org/content/great-labyrinthorchestral-dungeon-music
+Author:       MintoDog
+License:      CC0 (source page "License(s): CC0", linked to the CC0 1.0 deed)
+Description quote from source page:
+  "Orchestral dungeon music with sadness and power. This music is loopable."
+Original file: https://opengameart.org/sites/default/files/great_labyrinth_bpm160_0.ogg
+Local file:    assets/audio/music/great_labyrinth.ogg (renamed only, bytes unchanged)
+Duration:      132.75 s
+SHA-256:       0ff2f4830a23bd0075cd4d5d124e6a79f1a547dddc0faf6fb660c98c95545a3e
+Game use:      "chapter_5" — final descent toward the Book.
+
+-----------------------------------------------------------------------
+dark_forces.mp3 — boss 1, Great Crypt Spirit (floor 10)
+-----------------------------------------------------------------------
+Source page:  https://opengameart.org/content/dark-forcesloop
+Author:       Pro Sensory (Alex McCulloch)
+License:      CC0 (source page "License(s): CC0", linked to the CC0 1.0 deed)
+License quote from source page:
+  "all my music is public domain! / please include my name in your project's
+   credits, Alex McCulloch." (credit is given in CREDITS.md; CC0 does not
+   require it)
+Original file: https://opengameart.org/sites/default/files/dark_forces_loop_0.mp3
+Local file:    assets/audio/music/dark_forces.mp3 (renamed only, bytes unchanged)
+Duration:      123.38 s
+SHA-256:       b0d2e354e5c6dcbc8124892a386c87bdc9d912d75e2bd6531fd5cabbbfde7f73
+Game use:      "boss_1" — the teleporting crypt spirit.
+
+-----------------------------------------------------------------------
+battle_rpg_theme.ogg — boss 2, Eyeless Oracle (floor 20)
+-----------------------------------------------------------------------
+Source page:  https://opengameart.org/content/boss-battle-theme
+Author:       Cleyton Kauffman
+License:      CC0 (source page "License(s): CC0", linked to the CC0 1.0 deed)
+License quote from source page:
+  "Music by Cleyton Kauffman - soundcloud.com/cleytonkauffman"
+Description quote from source page:
+  "Music: Battle RPG Theme / Looped: Yes."
+Original file: https://opengameart.org/sites/default/files/CleytonRX%20-%20Battle%20RPG%20Theme%20Var_0.ogg
+Local file:    assets/audio/music/battle_rpg_theme.ogg (renamed only, bytes unchanged)
+Duration:      114.34 s
+SHA-256:       9a63f74305f5cbce8374a72a027a645c07c97663255aba0b817bc1f70c432ed5
+Game use:      "boss_2" — the oracle's triple-shot battle.
+
+-----------------------------------------------------------------------
+heavy_boss_2.ogg — boss 3, Bone Commander (floor 30)
+-----------------------------------------------------------------------
+Source page:  https://opengameart.org/content/heavy-boss-battle-2
+Author:       MintoDog
+License:      CC0 (source page "License(s): CC0", linked to the CC0 1.0 deed)
+Description quote from source page:
+  "Music for boss battle theme. This music is loopable."
+Original file: https://opengameart.org/sites/default/files/heavy_boss_battle_2_bpm110_0.ogg
+Local file:    assets/audio/music/heavy_boss_2.ogg (renamed only, bytes unchanged)
+Duration:      130.91 s
+SHA-256:       7c13288e62674ba3023079c3e6fe48be304a5a0371c6fa6f0b3b62e4f703b75c
+Game use:      "boss_3" — the undead archer commander.
+
+-----------------------------------------------------------------------
+heavy_boss_1.ogg — boss 4, Fallen Royal Guard (floor 40)
+-----------------------------------------------------------------------
+Source page:  https://opengameart.org/content/heavy-boss-battle-1
+Author:       MintoDog
+License:      CC0 (source page "License(s): CC0", linked to the CC0 1.0 deed)
+Description quote from source page:
+  "Music for boss battle theme. This music is loopable."
+Original file: https://opengameart.org/sites/default/files/heavy_boss_battle_1_bpm200_0.ogg
+Local file:    assets/audio/music/heavy_boss_1.ogg (renamed only, bytes unchanged)
+Duration:      108.00 s
+SHA-256:       4db07e3d7c7ed1bc662cea9481b87d53ad29c105dd921d1006373242bf459b8d
+Game use:      "boss_4" — the charging royal guard.
+
+-----------------------------------------------------------------------
+final_bossfight.mp3 — final boss, Book's Dark Avatar (floor 50)
+-----------------------------------------------------------------------
+Source page:  https://opengameart.org/content/bossfight-1
+Author:       G_P
+License:      CC0 (source page "License(s): CC0", linked to the CC0 1.0 deed)
+Description quote from source page:
+  "This is the first time I've tried to make longer boss fight style music."
+Original file: https://opengameart.org/sites/default/files/bossfight_.mp3
+Local file:    assets/audio/music/final_bossfight.mp3 (renamed only, bytes unchanged)
+Duration:      114.36 s
+SHA-256:       ee996695a08ae8479f19275c7447c6ed5ce7b431407f83cf4a2e802f0e1fa151
+Game use:      "final_boss" — distinct from the four earlier boss themes.
+
+-----------------------------------------------------------------------
+victory.mp3 — boss-defeated sting / redemption theme
+-----------------------------------------------------------------------
+Source page:  https://opengameart.org/content/medieval-victory-theme
+Author:       RandomMind
+License:      CC0 (source page "License(s): CC0", linked to the CC0 1.0 deed)
+Description quote from source page:
+  "My medieval victory track. Can be freely used for your projects.
+   Credits are appreciated but not required!"
+Original file: https://opengameart.org/sites/default/files/victory_0.mp3
+Local file:    assets/audio/music/victory.mp3 (renamed only, bytes unchanged)
+Duration:      32.44 s
+SHA-256:       2d9efe57361c016ee8c86853abb8a5f58ba30d59dbae222537165c000eb080c4
+Game use:      "victory" — played once after each boss is defeated.
+
+The older four MP3s in assets/audio/ (normal_loop, boss_loop, postfight and
+final_boss_sting) have no documented upstream licence. They are no longer
+referenced by the game and remain listed in docs/CLEANUP_CANDIDATES.md.
+They were not deleted or modified.

@@ -1,0 +1,18 @@
+Pack: Knights
+Author: zwonky
+Source: https://opengameart.org/content/knights
+License: CC0 1.0 Universal (OpenGameArt lists "License(s): CC0"; the page states
+         "Copyright/Attribution Notice: None.")
+Downloaded: 2026-11-28
+
+The source sheet is kept untouched at assets/imported/medieval-cc0/knights_zwonky_16x16_CC0.png
+(128x80, eight 16x16 poses in five palette variants).
+
+Frames extracted here (16x16, the sheet's flat purple-grey background made transparent):
+  knight_idle_00.png    - column 0, palette row 0
+  knight_run_00.png     - column 1, palette row 0 (Run1)
+  knight_run_01.png     - column 2, palette row 0 (Run2)
+  knight_hit_00.png     - column 4, palette row 0 (Attacking pose, used as the hurt frame)
+  knight_f_*            - the same poses from palette row 3, for the Valkyrie armour
+
+No pixels were redrawn or resampled.

@@ -1,0 +1,15 @@
+Sprites in this folder come from the CC0 pack below.
+
+Pack: 16x16 DungeonTileset II v1.7
+Author: 0x72 (Robert)
+Source page: https://0x72.itch.io/dungeontileset-ii
+License metadata on source page: "Asset license Creative Commons Zero v1.0 Universal"
+Author's license quote: "You can use this tileset for whatever you like (CC-0)."
+AI notice on source page: "Content No generative AI was used"
+Unchanged source archive: resources/0x72_DungeonTilesetII_v1.7.zip
+SHA-256 of source archive:
+  a5b23341ebc831d7798bfb9666d864a08c079bb7aed18e3cf023a27d517c1512
+CC0 1.0 Universal text: LICENSE.txt in this folder (same text as the project root LICENSE.md).
+
+The PNGs here are individual frames copied unchanged out of that archive. Some
+old knight frames are kept as source material but are no longer used at runtime.

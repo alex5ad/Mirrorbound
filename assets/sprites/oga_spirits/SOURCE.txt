@@ -1,0 +1,13 @@
+Pack: Skeleton and Ghost spritesheets (Ars Notoria)
+Author: Balmer
+Source: https://opengameart.org/content/skeleton-and-ghost-spritesheets-ars-notoria
+License: CC0 1.0 Universal (declared on the OpenGameArt page)
+Downloaded: 2026-11-28
+
+Frames were cut from the source sheets and reduced to 16x16 with nearest-neighbour
+filtering to match the rest of the game's sprites:
+  ghost_00..09.png     - ghost enemies and the Great Crypt Wraith boss
+  spirit_00..09.png    - spirit enemies and the Eyeless Oracle boss
+  skeleton_00..19.png  - skeleton archers and the Bone Commander boss
+
+The source archive is kept at assets/imported/oga-cc0-packs/skeleton_ghost.zip.

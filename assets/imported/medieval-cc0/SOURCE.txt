@@ -1,0 +1,19 @@
+Untouched source files for the medieval character and texture pass (2026-11-28).
+
+| File | Page | Author | License |
+| --- | --- | --- | --- |
+| knights_zwonky_16x16_CC0.png | https://opengameart.org/content/knights | zwonky | CC0, "Copyright/Attribution Notice: None." |
+| minimal_rpg_sprites_tiles_joyeuse_CC0.png | https://opengameart.org/content/16x16-minimalistic-rpg-spritessome-tiles | Joyeuse | CC0, attribution unnecessary |
+| king_gilead_armor_32x32_CC0.png | https://opengameart.org/content/gilead-king-in-armor | Razare2015 | CC0 (staged, not used) |
+| stone_tiles_320x192_txturs_CC0.png | https://opengameart.org/content/320-x-192-castle-tiles-pixel-art | txturs | CC0 |
+| castle_tileset_16x16_rottingpixels_CC0.png | https://opengameart.org/content/2d-castle-platformer-tileset-16x16 | RottingPixels | CC0 |
+| parchment_gui_panels_zwonky_CC0.png | https://opengameart.org/content/parchment-gui | zwonky | CC0, "Copyright/Attribution Notice: None." |
+| medieval_king_pack_2_luizmelo_CC0.zip | https://luizmelo.itch.io/medieval-king-pack-2 | LuizMelo | CC0; bundled License.txt says "This pack - Medieval King Pack 2 is Creative Commons Zero (CC-0)." |
+
+LICENSE.txt is the CC0 1.0 Universal text. Derived frames are documented in
+assets/sprites/medieval_knights/SOURCE.txt and assets/sprites/medieval_kings/SOURCE.txt.
+Derived textures are documented in assets/textures/medieval/SOURCE.txt.
+
+Rejected after checking the source pages: LuizMelo's Knight Pack ("Cannot be shared or
+resold as an asset"), Superdark's NPC pack (no formal CC0), Pixel Parchment UI Kit
+(CC-BY 4.0), SpriteCanvas "Pixel Iron Knight" (AI-generated). None were downloaded.

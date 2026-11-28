@@ -1,0 +1,20 @@
+Medieval stone and UI textures. All three source files are kept untouched in
+assets/imported/medieval-cc0/ and are CC0 1.0 Universal.
+
+stone_tiles.png (320x192, 20x12 tileable 16x16 stone tiles)
+  Source: https://opengameart.org/content/320-x-192-castle-tiles-pixel-art
+  Author: txturs
+  License quote: "License(s): CC0"; page text: "320 x 192 Tileable Castle Stone Tiles Pixel Art"
+
+castle_tiles.png (128x256, 8x16 grid of 16x16 castle stone/wood tiles)
+  Source: https://opengameart.org/content/2d-castle-platformer-tileset-16x16
+  Author: RottingPixels
+  License quote: "License(s): CC0"
+
+parchment_panels.png (144x48, 9x3 grid of 16x16 parchment and metal panels)
+  Source: https://opengameart.org/content/parchment-gui
+  Author: zwonky
+  License quote: "License(s): CC0"; "Copyright/Attribution Notice: None."
+
+Downloaded: 2026-11-28. The stone sheet is drawn tiled behind stone walls; the castle
+tiles and parchment panels are staged for further UI/background work.

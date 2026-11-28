@@ -1,0 +1,30 @@
+Original CC0 source archives kept for provenance. None are loaded by the game.
+
+0x72 DungeonTileset II v1.7
+  Author: 0x72 (Robert)
+  Source: https://0x72.itch.io/dungeontileset-ii
+  License quote: "You can use this tileset for whatever you like (CC-0)."
+  SHA-256:
+    a5b23341ebc831d7798bfb9666d864a08c079bb7aed18e3cf023a27d517c1512
+
+Kenney Tiny Dungeon
+  Author: Kenney
+  Source: https://kenney.nl/assets/tiny-dungeon
+  License quote: "License Creative Commons CC0"
+  SHA-256:
+    c109438ab06f65fd80f9b2686a4cf9c7c11dc64444b47333ec71d602f8bb5fc7
+
+Kenney Roguelike Characters
+  Author: Kenney, with help from Lynn Evers
+  Source: https://opengameart.org/content/roguelikerpg-pack-1700-tiles
+  License quote: "License(s): CC0"
+  SHA-256:
+    05c4c0af7326584cfffbbb196571eb9e102981d2033e90e225c5ba8da8771284
+
+Brackeys Platformer Assets
+  Author: Brackeys
+  License: CC0 1.0 Universal (license file inside the archive)
+  SHA-256:
+    ea8a4bc4d316e08bfc96e70220e2f5fedaa3536db372092404338057d1da3ef4
+
+CC0 1.0 Universal text for all four packs: ../LICENSE.md.

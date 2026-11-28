@@ -1,0 +1,47 @@
+Combat and interface sound effects (CC0 1.0 Universal / public domain).
+
+Source pack: "Fantasy Sound Effects (Tinysized SFX)"
+  Source page:      https://opengameart.org/content/fantasy-sound-effects-tinysized-sfx
+  Direct file:      https://opengameart.org/sites/default/files/tinysized.zip
+  Author:           Vehicle (OpenGameArt)
+  Uploaded:         2015-08-12 (pre-AI)
+  License quote:    "License(s): CC0"
+  Page description: "All sounds are organic and unprocessed, apart from normalization.
+                    96 files, 44.1kHz, 16bit."
+  Unchanged archive: source/tinysized.zip
+  SHA-256 of archive:
+    7f00e2b1dae15e68db0e1d6096767f03755e9e7c247128afc3e935e63774d7db
+
+Every runtime file below is an unchanged 44.1 kHz / 16-bit PCM WAV copy of a file
+in that archive, renamed to match the game's SFX names. `ui_tap.wav` is the only
+edit: a 60 ms faded click taken from 40-100 ms of `coinflip-01.wav`, made with
+`ffmpeg -i coinflip-01.wav -ss 0.04 -t 0.06 -af "afade=t=out:st=0.02:d=0.04,volume=4.0"`.
+
+This pack was chosen over the earlier "80 CC0 RPG SFX" pack: its sword clashes,
+metal hits, leather, glass, keys, book pages and creaks are dry, low-frequency
+foley, which sits with the game's dark, bass-heavy soundtrack instead of adding
+sparkling gem and creature noises.
+
+  Runtime file     Source WAV                        SHA-256 of runtime file
+  swing.wav        seax-unsheathe-02.wav             c9a69a0631f7c094a4c9a0c388979858a3f5642564062783770b15b8fc28f570
+  parry.wav        sword-clash-05.wav                3eb34d29cbc2f16d9a385ebebe36eb33fde2ffcab5c8fcf72429434b35df97e9
+  perfect.wav      sword-clash-03.wav                2fb00a674fc987ef8aeca008c6b3987e0df9b0c11a81fc892ade97c59534b188
+  bounce.wav       keyhole-lockbox-turn-01.wav       8a534c1cecba50a61ad031bb4fd2a2d085adb547b4652b960ec4e4fccc9bfb69
+  shoot.wav        arrow-feathers-01.wav             15493cd9a472a426602ab46fa27b5f012aa0b678dbf07fae0c1f68967ce96f5c
+  hit.wav          sword-clash-01.wav                58072bf9c80d84a37c4cfaeb694659dad3b5c4ecd24e2f7fc1e7c2fcdc7fc325
+  hurt.wav         cloth-pouch-shake-02.wav          1441af6eb1907eb85788bbab993524dda0070144a91c74ad9221d6c056476f92
+  die.wav          metal-hammer-hit-02.wav           867f94bfb19e7fb43ccc4a06147d1c259d9f36129afa3ff441cfcffe13a786de
+  heal.wav         bottle-glass-cork-twist-01.wav    9c1fcef23ad844f0066801fb53527d0358800b3f0d16f1e7f86fa1dfc8997102
+  gate.wav         floor-creak-01.wav                565bd04de41d915c2ff7eb875f2a0b965e1b3688607215f7820ca9ca80a14b41
+  magic.wav        vial-glass-uncork-01.wav          ed873427b5b41827e904f7bdc75bd41147d9466d1c46a641b1bbaec1ebd644f4
+  slam.wav         metal-hammer-hit-01.wav           5e3f5d77f72d5d700f8dd09e70f217de852f793e64056c7770618f59bf494d88
+  coin.wav         coin-spin-fall-01.wav             c22f51e651107b62b203ed093d709a914a22715e81a0189b102e747a2f4a0722
+  buy.wav          keyhole-lockbox-insert-01.wav     64e8e246cf97792714e71832610964f2542b70aa8ce98f4d1103c38f01a02502
+  scratch.wav      book-page-02.wav                  b14e15141984eb84bcbe8841139d3f1d4715eac4e64cf52091acffd8fe440331
+  ui_tap.wav       coinflip-01.wav                   319d8f7cf0f3640caedd24f4bf7316efabe2ec026cb38161c4f3678d36f05c78
+                   (60 ms click, faded and boosted)
+
+Full CC0 1.0 legal text is in LICENSE.txt. Downloaded and verified 2026-11-28.
+
+The four MP3 music files in assets/audio/ are a separate, undocumented legacy set
+and were not changed.

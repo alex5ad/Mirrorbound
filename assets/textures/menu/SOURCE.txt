@@ -1,0 +1,51 @@
+Main-menu textures (CC0 1.0 Universal / public domain).
+
+1. menu_parchment_bg.png (1152 x 648)
+   Derived from: source/cc0_large_parchment_1920x1080.png
+   Source page: https://opengameart.org/content/large-parchment-texture
+   Direct file: https://opengameart.org/sites/default/files/parchment.png
+   Author: Luke.RUSTLTD
+   License quote: "License(s): CC0"
+   Page description: "A large (1920x1080) parchment texture slightly weathered."
+   Uploaded 2010-11-14 (pre-AI). SHA-256 of unchanged source:
+   1a5864e3549355d83607b0dfd6a2093106b13df0a42227f17cb28bf488ab9207
+   The runtime PNG was resized to the 1152 x 648 menu resolution and reduced
+   to 256 colours. No pixels were redrawn.
+
+2. cc0_old_parchment_alpha.png (640 x 480, unchanged)
+   Source page: https://opengameart.org/content/old-parchment-paper
+   Direct file: https://opengameart.org/sites/default/files/parchment_alpha.png
+   Author: cron
+   License quote: "License(s): CC0"
+   Uploaded 2012-11-12 (pre-AI). SHA-256:
+   a6684d988405c7522d4206e995c097fbfc22ccf59a12643e0f63b9015bb34f74
+   Used for the torn parchment panel behind the menu buttons.
+
+3. cc0_handpainted_stone.png (1200 x 1200, unchanged)
+   Source page: https://opengameart.org/content/handpainted-stone-texture
+   Direct file: https://opengameart.org/sites/default/files/oldstone_0.png
+   Author: MELLE (Melissa Krautheim)
+   License quote: "License(s): CC0"
+   License quote: "It's freely available (CC0)"
+   Uploaded 2018-11-03; hand-painted, not AI-generated. SHA-256:
+   c0e2b065acb70f764ea41a29fe04b2cae1a83c31b2cd1323b0aabbd83677a593
+   Tiled and darkened behind the menu castle and title plaque.
+
+4. cc0_synthetic_wood_trim_512.png (512 x 512, unchanged)
+   Source page: https://screamingbrainstudios.itch.io/synthetic-texture-pack
+   Author: Screaming Brain Studios
+   License quote: "These textures are free to use in any project, commercial or
+   non-commercial, and have been released under the CC0/Public Domain license."
+   Content tag: "No generative AI was used"
+   Method: "Every texture in this pack has been made from scratch utilizing
+   texture synthesis and texture sampling, working with abandoned software and
+   public domain photographs."
+   SHA-256:
+   07813c27adc61c802c45d7ca50959cc474dae558f6ab56b06a89e21a21eab469
+   Used for the wooden trim around the parchment panels.
+
+Full CC0 1.0 legal text is in LICENSE.txt. Downloaded and verified 2026-11-28.
+
+Rejected during this search: itch.io packs with "AI Assisted" / AI-generated
+graphics (kaczor237, immortalblizz), the "no reselling or redistributing"
+antique-paper pack by Soren Häxan, dead/unverifiable pages, and paid packs.

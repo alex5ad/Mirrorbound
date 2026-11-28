@@ -1,0 +1,13 @@
+Pack: Fantasy 16x16 Asset Pack
+Author: OddPotatoGift
+Source: https://opengameart.org/content/fantasy-16x16-asset-pack
+License: CC0 1.0 Universal (declared on the OpenGameArt page)
+Downloaded: 2026-11-28
+
+monster1_00..07.png and monster2_00..07.png are frames from the pack's monster GIFs.
+
+demon_00..07.png are monster2 frames enlarged to 32x36 with nearest-neighbour
+filtering. That is the size of the old 0x72 big demon sprite, so the final boss keeps
+the same on-screen size and collision radius.
+
+The source archive is kept at assets/imported/oga-cc0-packs/fantasy16.zip.
